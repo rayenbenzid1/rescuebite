@@ -19,7 +19,7 @@ Alternative WSL (Ubuntu) : `wsl --install`, puis dans Ubuntu :
 
 ## 3. Environnement Python et dépendances
 ```powershell
-cd rescuebite-ai
+cd rescuebite
 py -m venv venv
 venv\Scripts\activate
 pip install -r requirements.txt

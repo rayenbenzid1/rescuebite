@@ -1,4 +1,4 @@
-/* RescueBite AI - JavaScript front (toutes les données viennent de l'API Flask/Redis) */
+/* RescueBite - JavaScript front (toutes les données viennent de l'API Flask/Redis) */
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const money = n => Number(n).toFixed(2) + ' DT';
